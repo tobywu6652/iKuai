@@ -1,1 +1,1 @@
-用于iKuai Bypass的分流订阅
+用于 [iKuai Bypass](https://github.com/joyanhui/ikuai-bypass) 的分流订阅
